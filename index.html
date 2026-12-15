@@ -17,7 +17,7 @@ main{max-width:1180px;margin:auto;padding:28px 4%}.hero{background:linear-gradie
 body{background:radial-gradient(circle at 8% 8%,#edf7ff 0,transparent 28%),linear-gradient(180deg,#f8fbff 0%,#f4f9fd 100%);color:var(--ink);line-height:1.55}
 header{padding:14px max(5%,calc((100% - 1180px)/2));box-shadow:0 5px 24px #244e6510;border-bottom:1px solid #e8f1f8}
 .brand{font-size:1.55rem;letter-spacing:-.7px;gap:12px}.brand>div{background:#fff4c9;border-radius:16px;width:46px;height:46px;display:grid;place-items:center;box-shadow:0 4px 12px #a18b3b20}
-.brand span{color:#245d78}
+.brand span{color:#245d78}\n.brand .brand-mascot{width:54px;height:54px;object-fit:contain;border-radius:14px;background:#fff4c9}\n.hero-mascot{width:min(100%,390px);height:auto;object-fit:contain;justify-self:center;border-radius:22px;mix-blend-mode:multiply}\n@media(max-width:800px){.hero-mascot{width:min(75%,300px)}}
 nav{gap:7px}nav button{border-radius:13px;padding:10px 14px;font-size:.94rem;transition:background .2s,transform .2s}
 nav button:hover{background:#f0f7fc;transform:translateY(-1px)}nav button.active{background:#e2f2ff;color:#205d7a;box-shadow:inset 0 0 0 1px #c7e4f7}
 main{padding-top:34px;padding-bottom:45px}
@@ -52,11 +52,11 @@ button.outline:hover{background:#f2f9fe}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="chick" style="font-size:1.6rem">🐥</div><span>Verbify</span></div><nav id="nav">
+<header><div class="brand"><img class="chick brand-mascot" src="./vify.jpg" alt="Vify, la mascota de Verbify"><span>Verbify</span></div><nav id="nav">
 <button class="active" data-page="home">Inicio</button><button data-page="learn">Aprender</button><button data-page="games">Juegos</button><button data-page="progress">Mi progreso</button><button data-page="settings">Ajustes</button></nav></header>
 <main>
 <section id="home" class="page active">
-<div class="hero"><div><span class="pill">Tu inglés · Tu ritmo</span><h1>¡Hola! Vamos a dominar los verbos.</h1><p>Soy Vify 🐥. Practica, juega y descubre los verbos irregulares poco a poco. ¡Tú puedes!</p><button onclick="showPage('learn')">Empezar a aprender</button> <button class="outline" onclick="showPage('games')">Jugar ahora</button></div><div class="mascot">🐥<div style="font-size:1.2rem">🎒</div></div></div>
+<div class="hero"><div><span class="pill">Tu inglés · Tu ritmo</span><h1>¡Hola! Vamos a dominar los verbos.</h1><p>Soy Vify 🐥. Practica, juega y descubre los verbos irregulares poco a poco. ¡Tú puedes!</p><button onclick="showPage('learn')">Empezar a aprender</button> <button class="outline" onclick="showPage('games')">Jugar ahora</button></div><img class="mascot hero-mascot" src="./vify.jpg" alt="Vify, el pollito de Verbify con su mochila roja"></div>
 <div class="section-title"><h2>Tu panel</h2><span class="muted">Demo local</span></div><div class="grid"><div class="card"><div class="muted">Verbos practicados</div><div class="stat" id="practiced">0</div><div class="small">en esta sesión</div></div><div class="card"><div class="muted">Puntos</div><div class="stat" id="points">0 ✨</div><div class="small">¡Cada práctica cuenta!</div></div><div class="card"><div class="muted">Objetivo de hoy</div><div class="stat">5 verbos</div><div class="progress"><i id="goalbar" style="width:0%"></i></div></div></div>
 <div class="grid2"><div class="card"><h3>✨ Recomendado para ti</h3><p id="recommend">Empieza con una pequeña práctica de verbos básicos.</p><button onclick="showPage('learn')">Practicar</button></div><div class="sidebar-note"><h3>💡 Consejo de Vify</h3><p>Aprende en sesiones cortas y vuelve a practicar los verbos que más te cuestan. ¡No pasa nada si te equivocas!</p></div></div>
 </section>
