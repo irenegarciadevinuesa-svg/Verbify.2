@@ -9,12 +9,12 @@
 <!-- Pollito frontal, muy redondito -->
 <path d="M160 35C145 15 125 20 119 35Q111 49 130 62C80 77 48 123 48 180Q42 219 68 244Q67 291 111 314Q132 326 160 326Q188 326 209 314Q253 291 252 244Q278 219 272 180Q272 103 211 69Q198 62 181 59Q177 43 160 35Z" fill="url(#y)" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
 <!-- Tirantes mochila -->
-<path d="M91 166Q75 180 81 211L93 245Q98 257 111 250L125 239Q111 218 117 190" fill="none" stroke="#78A8E5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M229 166Q245 180 239 211L227 245Q222 257 209 250L195 239Q209 218 203 190" fill="none" stroke="#78A8E5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M91 169Q78 183 85 210L96 239M229 169Q242 183 235 210L224 239" fill="none" stroke="#CFE3FF" stroke-width="6" stroke-linecap="round"/>
+<path d="M83 183Q69 199 76 226L88 251Q94 261 106 252L116 242Q102 222 108 201" fill="none" stroke="#78A8E5" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M237 183Q251 199 244 226L232 251Q226 261 214 252L204 242Q218 222 212 201" fill="none" stroke="#78A8E5" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83 185Q72 201 80 226L91 246M237 185Q248 201 240 226L229 246" fill="none" stroke="#CFE3FF" stroke-width="5" stroke-linecap="round"/>
 <!-- Brazos y alitas agarrando los tirantes -->
-<path d="M88 215Q65 227 72 252Q80 276 108 270Q126 266 132 248L119 224Q107 211 88 215Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
-<path d="M232 215Q255 227 248 252Q240 276 212 270Q194 266 188 248L201 224Q213 211 232 215Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
+<path d="M91 225Q69 234 76 255Q84 277 109 271Q126 266 130 249Q125 232 110 226Q100 221 91 225Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
+<path d="M229 225Q251 234 244 255Q236 277 211 271Q194 266 190 249Q195 232 210 226Q220 221 229 225Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
 <!-- Ojos y brillo -->
 <ellipse cx="119" cy="158" rx="18" ry="27" fill="#654638"/>
 <ellipse cx="201" cy="158" rx="18" ry="27" fill="#654638"/>
