@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360">
 <defs>
- <linearGradient id="yellow" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#FFF29B"/><stop offset="1" stop-color="#FFDA58"/></linearGradient>
- <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B9D9FF"/><stop offset="1" stop-color="#83B5F1"/></linearGradient>
+ <linearGradient id="y" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#FFF2A0"/><stop offset="1" stop-color="#FFE47A"/></linearGradient>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B9D8FF"/><stop offset="1" stop-color="#83B4F0"/></linearGradient>
 </defs>
-<!-- Mochila completa detrás del pollito -->
-<path d="M75 132Q54 140 54 164V235Q54 258 78 258H242Q266 258 266 235V164Q266 140 245 132L224 157H96Z" fill="url(#blue)" stroke="#6F9ED8" stroke-width="7" stroke-linejoin="round"/>
-<path d="M91 150Q75 153 75 174V226Q75 241 91 241H229Q245 241 245 226V174Q245 153 229 150" fill="none" stroke="#D7E9FF" stroke-width="7" stroke-linecap="round"/>
-<!-- Cuerpo redondito -->
-<path d="M160 66C147 48 148 34 159 22C175 35 181 48 178 65C220 72 250 106 250 151V205C250 249 214 279 160 279S70 249 70 205V151C70 106 101 73 143 65Z" fill="url(#yellow)" stroke="#E9B33F" stroke-width="7" stroke-linejoin="round"/>
-<!-- Alitas pequeñas -->
-<path d="M78 187Q56 197 65 218Q75 234 99 222L111 205" fill="#FFE477" stroke="#E9B33F" stroke-width="6" stroke-linejoin="round"/>
-<path d="M242 187Q264 197 255 218Q245 234 221 222L209 205" fill="#FFE477" stroke="#E9B33F" stroke-width="6" stroke-linejoin="round"/>
-<!-- Tirantes mochila por encima de los hombros -->
-<path d="M91 134Q75 145 79 174L89 199Q94 211 107 204L116 197Q103 178 111 151" fill="none" stroke="#6F9ED8" stroke-width="12" stroke-linecap="round"/>
-<path d="M229 134Q245 145 241 174L231 199Q226 211 213 204L204 197Q217 178 209 151" fill="none" stroke="#6F9ED8" stroke-width="12" stroke-linecap="round"/>
-<path d="M91 134Q75 145 79 174L89 199" fill="none" stroke="#C9E1FF" stroke-width="5" stroke-linecap="round"/>
-<path d="M229 134Q245 145 241 174L231 199" fill="none" stroke="#C9E1FF" stroke-width="5" stroke-linecap="round"/>
-<!-- Cara -->
-<ellipse cx="128" cy="155" rx="12" ry="17" fill="#51382D"/>
-<ellipse cx="192" cy="155" rx="12" ry="17" fill="#51382D"/>
-<ellipse cx="132" cy="149" rx="4" ry="5" fill="#fff"/>
-<ellipse cx="196" cy="149" rx="4" ry="5" fill="#fff"/>
-<path d="M150 177Q160 169 170 177L160 190Z" fill="#F6A34B" stroke="#D98A36" stroke-width="3" stroke-linejoin="round"/>
-<ellipse cx="105" cy="184" rx="12" ry="7" fill="#F5A0A0" opacity=".8"/>
-<ellipse cx="215" cy="184" rx="12" ry="7" fill="#F5A0A0" opacity=".8"/>
+<!-- Mochila azul, completa y redondeada -->
+<path d="M75 165Q53 170 53 198V267Q53 293 80 293H240Q267 293 267 267V198Q267 170 245 165L224 190H96Z" fill="url(#b)" stroke="#78A8E5" stroke-width="7" stroke-linejoin="round"/>
+<path d="M73 205Q73 184 91 181M247 205Q247 184 229 181" fill="none" stroke="#DCEBFF" stroke-width="7" stroke-linecap="round"/>
+<!-- Pollito frontal, muy redondito -->
+<path d="M160 35C145 15 125 20 119 35Q111 49 130 62C80 77 48 123 48 180Q42 219 68 244Q67 291 111 314Q132 326 160 326Q188 326 209 314Q253 291 252 244Q278 219 272 180Q272 103 211 69Q198 62 181 59Q177 43 160 35Z" fill="url(#y)" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
+<!-- Tirantes mochila -->
+<path d="M91 166Q75 180 81 211L93 245Q98 257 111 250L125 239Q111 218 117 190" fill="none" stroke="#78A8E5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M229 166Q245 180 239 211L227 245Q222 257 209 250L195 239Q209 218 203 190" fill="none" stroke="#78A8E5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91 169Q78 183 85 210L96 239M229 169Q242 183 235 210L224 239" fill="none" stroke="#CFE3FF" stroke-width="6" stroke-linecap="round"/>
+<!-- Brazos y alitas agarrando los tirantes -->
+<path d="M88 215Q65 227 72 252Q80 276 108 270Q126 266 132 248L119 224Q107 211 88 215Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
+<path d="M232 215Q255 227 248 252Q240 276 212 270Q194 266 188 248L201 224Q213 211 232 215Z" fill="#FFE78B" stroke="#EDB84E" stroke-width="7" stroke-linejoin="round"/>
+<!-- Ojos y brillo -->
+<ellipse cx="119" cy="158" rx="18" ry="27" fill="#654638"/>
+<ellipse cx="201" cy="158" rx="18" ry="27" fill="#654638"/>
+<ellipse cx="125" cy="148" rx="7" ry="9" fill="#fff"/>
+<ellipse cx="207" cy="148" rx="7" ry="9" fill="#fff"/>
+<!-- Pico y mejillas -->
+<path d="M143 185Q160 174 177 185L160 204Z" fill="#F6B45B" stroke="#E8A34B" stroke-width="5" stroke-linejoin="round"/>
+<ellipse cx="82" cy="202" rx="19" ry="13" fill="#F6A4A6" opacity=".8"/>
+<ellipse cx="238" cy="202" rx="19" ry="13" fill="#F6A4A6" opacity=".8"/>
 <!-- Patitas -->
-<path d="M128 273Q125 287 111 291Q130 300 145 286L151 278M192 273Q195 287 209 291Q190 300 175 286L169 278" fill="#F6C04E" stroke="#E9A83B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 317Q120 333 101 337Q112 349 135 339L151 326M195 317Q200 333 219 337Q208 349 185 339L169 326" fill="#F5C45E" stroke="#EAB14A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
